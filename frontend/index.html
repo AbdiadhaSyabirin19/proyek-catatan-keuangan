@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF--8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Manajer Keuangan</title>
+    <title>DompetKu - Manajer Keuangan</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
@@ -32,9 +32,9 @@
 
         .container { max-width: 700px; margin: 20px auto; }
 
-        header { text-align: center; margin-bottom: 40px; }
+        header { text-align: center; margin-bottom: 50px; } /* Menambah jarak bawah header */
         header h1 {
-            font-size: 2.5em;
+            font-size: 2.8em; /* Sedikit memperbesar judul utama */
             margin: 0;
             font-weight: 700;
         }
@@ -48,28 +48,28 @@
             background-color: var(--card-bg);
             border: 1px solid var(--border-color);
             border-radius: 16px;
-            padding: 30px; /* Menambah padding agar lebih lega */
+            padding: 35px; /* PERBAIKAN: Padding diperlebar agar kartu utama lebih lega */
             margin-bottom: 25px;
             transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
         }
 
         h2 {
-            margin-top: 0; margin-bottom: 25px; /* Menambah margin bawah */
+            margin-top: 0; margin-bottom: 25px;
             color: var(--text-secondary); font-size: 1.1em; font-weight: 600;
-            border-bottom: 1px solid var(--border-color); padding-bottom: 15px; /* Menambah padding bawah */
+            border-bottom: 1px solid var(--border-color); padding-bottom: 15px;
         }
         
-        /* -- SUMMARY CARD BARU & RAPI -- */
+        /* -- SUMMARY CARD PERBAIKAN -- */
         .summary {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-            gap: 20px;
-            padding: 0; /* Menghapus padding agar kartu di dalamnya pas */
+            gap: 25px; /* PERBAIKAN: Jarak antar kartu diperlebar */
+            padding: 0; 
         }
         
         .summary-item {
             background-color: #252525;
-            padding: 20px;
+            padding: 25px; /* PERBAIKAN: Padding internal kartu diperlebar agar seimbang */
             border-radius: 12px;
             border: 1px solid var(--border-color);
             transition: transform 0.2s ease, box-shadow 0.2s ease;
@@ -82,17 +82,17 @@
 
         .summary-item .header {
             display: flex;
-            align-items: center; /* KUNCI UTAMA: Membuat ikon dan teks sejajar */
-            gap: 12px; /* Menambah jarak antara ikon dan teks */
-            margin-bottom: 15px; /* Memberi jarak ke nominal di bawahnya */
+            align-items: center; 
+            gap: 12px; 
+            margin-bottom: 15px; 
         }
 
         .summary-item .icon {
             display: flex;
             align-items: center;
             justify-content: center;
-            width: 40px; /* Memperbesar area ikon */
-            height: 40px; /* Memperbesar area ikon */
+            width: 40px; 
+            height: 40px; 
             border-radius: 50%;
         }
         
@@ -101,14 +101,14 @@
         .balance-icon { background-color: rgba(54, 114, 255, 0.1); }
 
         .summary-item h3 {
-            margin: 0; font-size: 1em; /* Memperbesar sedikit font judul */
-            color: var(--text-primary); /* Membuat judul lebih terang */
+            margin: 0; font-size: 1em; 
+            color: var(--text-primary); 
             font-weight: 600;
         }
 
         .summary-item span {
             display: block;
-            font-size: 2em; /* Memperbesar font nominal */
+            font-size: 2em; 
             font-weight: 700;
         }
         
@@ -117,12 +117,12 @@
         #saldo { color: var(--primary-accent); }
 
         /* -- FORM -- */
-        #form-transaksi { display: grid; gap: 20px; } /* Menambah jarak antar input */
+        #form-transaksi { display: grid; gap: 20px; } 
         .input-group { display: flex; flex-direction: column; }
         .input-group label { margin-bottom: 8px; font-size: 0.9em; color: var(--text-secondary); }
         input[type="text"], input[type="number"] {
             background-color: var(--bg-dark); border: 1px solid var(--border-color);
-            border-radius: 8px; padding: 14px; color: var(--text-primary); /* Menambah padding input */
+            border-radius: 8px; padding: 14px; color: var(--text-primary);
             font-size: 1em; transition: all 0.2s ease;
         }
         input:focus {
@@ -174,7 +174,7 @@
             color: var(--text-secondary);
         }
         .empty-state .icon {
-            font-size: 4em; /* Memperbesar ikon 'empty state' */
+            font-size: 4em; 
             margin-bottom: 15px;
             display: block;
         }
@@ -185,14 +185,14 @@
 <body>
     <div class="container">
         <header>
-            <h1>Ringkasan Keuangan</h1>
-            <p>Selamat datang! Berikut gambaran cashflow Anda.</p>
+            <h1>DompetKu</h1> <p>Catat dan kelola semua transaksimu di satu tempat.</p>
         </header>
 
-        <div class="card summary"> <div class="summary-item">
+        <div class="card summary">
+            <div class="summary-item">
                 <div class="header">
                     <div class="icon income-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrow-up-circle-fill" viewBox="0 0 16 16" style="color: var(--success-accent);">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16" style="color: var(--success-accent);">
                             <path d="M16 8A8 8 0 1 0 0 8a8 8 0 0 0 16 0zm-7.5 3.5a.5.5 0 0 1-1 0V5.707L5.354 7.854a.5.5 0 1 1-.708-.708l3-3a.5.5 0 0 1 .708 0l3 3a.5.5 0 0 1-.708.708L8.5 5.707V11.5z"/>
                         </svg>
                     </div>
@@ -203,7 +203,7 @@
             <div class="summary-item">
                 <div class="header">
                     <div class="icon expense-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-arrow-down-circle-fill" viewBox="0 0 16 16" style="color: var(--danger-accent);">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16" style="color: var(--danger-accent);">
                             <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM8.5 4.5a.5.5 0 0 0-1 0v5.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V4.5z"/>
                         </svg>
                     </div>
@@ -214,7 +214,7 @@
             <div class="summary-item">
                 <div class="header">
                     <div class="icon balance-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-wallet2" viewBox="0 0 16 16" style="color: var(--primary-accent);">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16" style="color: var(--primary-accent);">
                             <path d="M12.136.326A1.5 1.5 0 0 1 14 1.78V3h.5A1.5 1.5 0 0 1 16 4.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 0 13.5v-9a1.5 1.5 0 0 1 1.432-1.499L12.136.326zM5.562 3H13V1.78a.5.5 0 0 0-.621-.484L5.562 3zM1.5 4a.5.5 0 0 0-.5.5v9a.5.5 0 0 0 .5.5h13a.5.5 0 0 0 .5-.5v-9a.5.5 0 0 0-.5-.5h-13z"/>
                         </svg>
                     </div>
